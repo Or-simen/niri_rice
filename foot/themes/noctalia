@@ -1,0 +1,24 @@
+[colors-dark]
+background = 13140f
+foreground = e4e3db
+
+selection-background = a1d0c8
+selection-foreground = 023732
+
+regular0 = 45483c
+regular1 = ffb4ab
+regular2 = b2d26b
+regular3 = c2caaa
+regular4 = a1d0c8
+regular5 = b2d26b
+regular6 = c2caaa
+regular7 = e4e3db
+
+bright0  = c6c8b8
+bright1  = ffb4ab
+bright2  = b2d26b
+bright3  = c2caaa
+bright4  = a1d0c8
+bright5  = b2d26b
+bright6  = c2caaa
+bright7  = e4e3db
